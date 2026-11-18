@@ -51,11 +51,11 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-saffron-400 shrink-0" />
-                <span>contact@poojapalace.in</span>
+                <span>panditpoojaseva@gmail.com</span>
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-saffron-400 shrink-0" />
-                <span>+91 98765 43210</span>
+                <span>++91 7668119521</span>
               </li>
             </ul>
           </div>

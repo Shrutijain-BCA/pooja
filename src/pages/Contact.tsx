@@ -83,7 +83,7 @@ export default function Contact() {
               <div>
                 <h3 className="font-medium text-temple-900">Email</h3>
                 <p className="text-sm text-temple-500 mt-1">
-                  contact@poojapalace.in
+                  panditpoojaseva@gmail.com
                 </p>
               </div>
             </div>
