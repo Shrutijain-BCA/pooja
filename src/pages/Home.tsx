@@ -8,6 +8,7 @@ import PoojaCard from '../components/PoojaCard';
 import PopularPoojasCarousel from '../components/Popularpoojascarousel';
 import FestiveSpecials from '../components/FestiveSpecials';
 import { isFestiveNow } from '../lib/helpers';
+import { Helmet } from 'react-helmet-async';
 
 const panditJi = [
   {
@@ -228,153 +229,187 @@ export default function Home() {
   if (loading) return <LoadingSpinner />;
 
   return (
-    <div>
-      {/* Hero Section */}
-      <section className="relative min-h-[600px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0">
-          <img
-            src="https://images.pexels.com/photos/32111239/pexels-photo-32111239.jpeg?auto=compress&cs=tinysrgb&w=1920"
-            alt="Ganga Aarti ceremony"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-temple-950/80 via-temple-900/60 to-temple-950/80" />
-        </div>
-        <div className="relative section-container text-center py-20">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 mb-6 animate-fade-in">
-            <Sparkles className="w-4 h-4 text-saffron-300" />
-            <span className="text-sm text-white/90 font-medium">Authentic Vedic Rituals</span>
-          </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white max-w-3xl mx-auto leading-tight text-balance animate-slide-up">
-            Book Sacred Poojas at India's Most Revered Destinations
-          </h1>
-          <p className="mt-6 text-lg text-white/80 max-w-2xl mx-auto animate-slide-up" style={{ animationDelay: '0.1s' }}>
-            Experience authentic Vedic rituals arranged with trusted Pandit Ji at sacred destinations across India.
-          </p>
-          <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center animate-slide-up" style={{ animationDelay: '0.2s' }}>
-            <Link to="/explore-poojas" className="btn-primary text-base px-8 py-3.5">
-              Explore Poojas <ArrowRight className="w-5 h-5" />
-            </Link>
-            <Link to="/find-a-pooja" className="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg bg-white/10 backdrop-blur-sm text-white font-medium border border-white/20 hover:bg-white/20 transition-all duration-200">
-              <Search className="w-5 h-5" /> Find a Pooja
-            </Link>
-          </div>
-        </div>
-      </section>
+    <>
+      <Helmet>
+        <title>
+          Online Pooja Booking in Haridwar & Rishikesh | Pandit Pooja Seva
+        </title>
 
-      {/* Certified Pandit Ji */}
-      <section className="section-container py-16 md:py-20">
-        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
-          <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2 text-saffron-700 text-sm font-semibold uppercase tracking-[0.18em] mb-3">
-              <span className="w-8 h-px bg-saffron-400" />
-              Meet your spiritual guide
+        <meta
+          name="description"
+          content="Book authentic Vedic Poojas in Haridwar and Rishikesh with experienced Pandits. Explore sacred rituals, choose your destination and book online."
+        />
+
+        <link
+          rel="canonical"
+          href="https://panditpoojaseva.com/"
+        />
+
+        <meta
+          property="og:title"
+          content="Online Pooja Booking in Haridwar & Rishikesh | Pandit Pooja Seva"
+        />
+
+        <meta
+          property="og:description"
+          content="Book authentic Vedic Poojas in Haridwar and Rishikesh with experienced Pandits."
+        />
+
+        <meta
+          property="og:url"
+          content="https://panditpoojaseva.com/"
+        />
+      </Helmet>
+      <div>
+        {/* Hero Section */}
+        <section className="relative min-h-[600px] flex items-center justify-center overflow-hidden">
+          <div className="absolute inset-0">
+            <img
+              src="https://images.pexels.com/photos/32111239/pexels-photo-32111239.jpeg?auto=compress&cs=tinysrgb&w=1920"
+              alt="Ganga Aarti ceremony"
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-b from-temple-950/80 via-temple-900/60 to-temple-950/80" />
+          </div>
+          <div className="relative section-container text-center py-20">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 mb-6 animate-fade-in">
+              <Sparkles className="w-4 h-4 text-saffron-300" />
+              <span className="text-sm text-white/90 font-medium">Authentic Vedic Rituals</span>
             </div>
-            <h2 className="section-title">Experienced Pandit Ji, Trusted by Families</h2>
-            <p className="section-subtitle max-w-xl">
-              Every ritual is led with traditional knowledge, personal care, and the dignity your sacred occasion deserves.
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white max-w-3xl mx-auto leading-tight text-balance animate-slide-up">
+              Book Pooja in Haridwar & Rishikesh with Experienced Pandits
+            </h1>
+            <p className="mt-6 text-lg text-white/80 max-w-2xl mx-auto animate-slide-up" style={{ animationDelay: '0.1s' }}>
+              Discover authentic Vedic Poojas in Haridwar and Rishikesh,
+              performed by experienced Pandits. Explore sacred rituals,
+              choose your preferred destination, and book your Pooja online
+              with ease.
             </p>
+            <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center animate-slide-up" style={{ animationDelay: '0.2s' }}>
+              <Link to="/explore-poojas" className="btn-primary text-base px-8 py-3.5">
+                Explore Poojas <ArrowRight className="w-5 h-5" />
+              </Link>
+              <Link to="/find-a-pooja" className="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg bg-white/10 backdrop-blur-sm text-white font-medium border border-white/20 hover:bg-white/20 transition-all duration-200">
+                <Search className="w-5 h-5" /> Find a Pooja
+              </Link>
+            </div>
           </div>
-          <Link to="/contact" className="hidden sm:inline-flex items-center gap-2 text-saffron-700 font-semibold hover:gap-3 transition-all">
-            Need help choosing a Pandit Ji <ArrowRight className="w-4 h-4" />
-          </Link>
-        </div>
+        </section>
 
-        <div className="relative">
-          {/* Blur fade, left edge (shows once you have scrolled) */}
-          <div
-            aria-hidden="true"
-            className={`pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-white/60 to-transparent backdrop-blur-md transition-opacity duration-300 sm:w-24 [-webkit-mask-image:linear-gradient(to_right,black,transparent)] [mask-image:linear-gradient(to_right,black,transparent)] ${panditEdge.left ? 'opacity-100' : 'opacity-0'
-              }`}
-          />
-          {/* Blur fade, right edge (shows while more cards remain) */}
-          <div
-            aria-hidden="true"
-            className={`pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-white/60 to-transparent backdrop-blur-md transition-opacity duration-300 sm:w-24 [-webkit-mask-image:linear-gradient(to_left,black,transparent)] [mask-image:linear-gradient(to_left,black,transparent)] ${panditEdge.right ? 'opacity-100' : 'opacity-0'
-              }`}
-          />
-
-          {/* Arrows (desktop) */}
-          {panditEdge.left && (
-            <button
-              type="button"
-              onClick={() => scrollPandits(-1)}
-              aria-label="Previous Pandit Ji"
-              className="absolute left-2 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 text-temple-700 shadow-lg transition hover:bg-white md:flex"
-            >
-              <ChevronLeft className="h-5 w-5" />
-            </button>
-          )}
-          {panditEdge.right && (
-            <button
-              type="button"
-              onClick={() => scrollPandits(1)}
-              aria-label="Next Pandit Ji"
-              className="absolute right-2 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 text-temple-700 shadow-lg transition hover:bg-white md:flex"
-            >
-              <ChevronRight className="h-5 w-5" />
-            </button>
-          )}
-
-          {/* Scrolling row */}
-          <div
-            ref={panditTrackRef}
-            onScroll={updatePanditEdges}
-            className="flex snap-x snap-mandatory gap-5 overflow-x-auto overscroll-x-contain scroll-smooth pb-6 pt-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-          >
-            {panditJi.map((pandit, index) => (
-              <div
-                key={pandit.name}
-                className="w-[80%] shrink-0 snap-start sm:w-[calc((100%_-_20px)/2)] lg:w-[calc((100%_-_60px)/3.4)]"
-              >
-                <article
-                  className="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-temple-950 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
-                  style={{ animationDelay: `${index * 0.08}s` }}
-                >
-                  <div className="relative h-72 overflow-hidden">
-                    <img
-                      src={pandit.image}
-                      alt={`${pandit.name}, ${pandit.title}`}
-                      className="w-full h-full object-cover object-top grayscale-[15%] group-hover:scale-105 group-hover:grayscale-0 transition-all duration-700"
-                      loading="lazy"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-temple-950 via-temple-950/20 to-transparent" />
-                    <div className="absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1.5 text-xs font-semibold text-temple-800 shadow-sm">
-                      <BadgeCheck className="w-4 h-4 text-green-600" /> Certified
-                    </div>
-                    <div className="absolute bottom-4 left-5 right-5">
-                      <h3 className="text-xl font-serif font-bold text-white">{pandit.name}</h3>
-                      <p className="text-saffron-300 text-sm mt-1">{pandit.title}</p>
-                    </div>
-                  </div>
-                  <div className="flex flex-1 flex-col p-5 text-white">
-                    <div className="flex items-center gap-2 text-sm text-white/75 mb-4">
-                      <Star className="w-4 h-4 fill-saffron-400 text-saffron-400" />
-                      <span>{pandit.experience}</span>
-                    </div>
-                    <div className="space-y-3 text-sm">
-                      <div className="flex items-start gap-2.5">
-                        <BookOpen className="w-4 h-4 text-saffron-400 mt-0.5 shrink-0" />
-                        <span className="text-white/80">{pandit.specialty}</span>
-                      </div>
-                      <div className="flex items-start gap-2.5">
-                        <Languages className="w-4 h-4 text-saffron-400 mt-0.5 shrink-0" />
-                        <span className="text-white/80">{pandit.languages}</span>
-                      </div>
-                    </div>
-                    <div className="flex-1" />
-                    <Link to="/explore-poojas" className="mt-5 pt-4 border-t border-white/10 flex items-center justify-between text-sm font-semibold text-saffron-300 hover:text-saffron-200 transition-colors">
-                      Book a pooja <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                    </Link>
-                  </div>
-                </article>
+        {/* Certified Pandit Ji */}
+        <section className="section-container py-16 md:py-20">
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
+            <div className="max-w-2xl">
+              <div className="inline-flex items-center gap-2 text-saffron-700 text-sm font-semibold uppercase tracking-[0.18em] mb-3">
+                <span className="w-8 h-px bg-saffron-400" />
+                Meet your spiritual guide
               </div>
-            ))}
+              <h2 className="section-title">Experienced Pandit Ji, Trusted by Families</h2>
+              <p className="section-subtitle max-w-xl">
+                Every ritual is led with traditional knowledge, personal care, and the dignity your sacred occasion deserves.
+              </p>
+            </div>
+            <Link to="/contact" className="hidden sm:inline-flex items-center gap-2 text-saffron-700 font-semibold hover:gap-3 transition-all">
+              Need help choosing a Pandit Ji <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
-        </div>
-      </section>
 
-      {/* Devotee Experiences */}
-      {/* <section className="bg-temple-50 py-16 md:py-20 bg-saffron-50">
+          <div className="relative">
+            {/* Blur fade, left edge (shows once you have scrolled) */}
+            <div
+              aria-hidden="true"
+              className={`pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-white/60 to-transparent backdrop-blur-md transition-opacity duration-300 sm:w-24 [-webkit-mask-image:linear-gradient(to_right,black,transparent)] [mask-image:linear-gradient(to_right,black,transparent)] ${panditEdge.left ? 'opacity-100' : 'opacity-0'
+                }`}
+            />
+            {/* Blur fade, right edge (shows while more cards remain) */}
+            <div
+              aria-hidden="true"
+              className={`pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-white/60 to-transparent backdrop-blur-md transition-opacity duration-300 sm:w-24 [-webkit-mask-image:linear-gradient(to_left,black,transparent)] [mask-image:linear-gradient(to_left,black,transparent)] ${panditEdge.right ? 'opacity-100' : 'opacity-0'
+                }`}
+            />
+
+            {/* Arrows (desktop) */}
+            {panditEdge.left && (
+              <button
+                type="button"
+                onClick={() => scrollPandits(-1)}
+                aria-label="Previous Pandit Ji"
+                className="absolute left-2 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 text-temple-700 shadow-lg transition hover:bg-white md:flex"
+              >
+                <ChevronLeft className="h-5 w-5" />
+              </button>
+            )}
+            {panditEdge.right && (
+              <button
+                type="button"
+                onClick={() => scrollPandits(1)}
+                aria-label="Next Pandit Ji"
+                className="absolute right-2 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 text-temple-700 shadow-lg transition hover:bg-white md:flex"
+              >
+                <ChevronRight className="h-5 w-5" />
+              </button>
+            )}
+
+            {/* Scrolling row */}
+            <div
+              ref={panditTrackRef}
+              onScroll={updatePanditEdges}
+              className="flex snap-x snap-mandatory gap-5 overflow-x-auto overscroll-x-contain scroll-smooth pb-6 pt-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            >
+              {panditJi.map((pandit, index) => (
+                <div
+                  key={pandit.name}
+                  className="w-[80%] shrink-0 snap-start sm:w-[calc((100%_-_20px)/2)] lg:w-[calc((100%_-_60px)/3.4)]"
+                >
+                  <article
+                    className="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-temple-950 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+                    style={{ animationDelay: `${index * 0.08}s` }}
+                  >
+                    <div className="relative h-72 overflow-hidden">
+                      <img
+                        src={pandit.image}
+                        alt={`${pandit.name}, ${pandit.title}`}
+                        className="w-full h-full object-cover object-top grayscale-[15%] group-hover:scale-105 group-hover:grayscale-0 transition-all duration-700"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-temple-950 via-temple-950/20 to-transparent" />
+                      <div className="absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1.5 text-xs font-semibold text-temple-800 shadow-sm">
+                        <BadgeCheck className="w-4 h-4 text-green-600" /> Certified
+                      </div>
+                      <div className="absolute bottom-4 left-5 right-5">
+                        <h3 className="text-xl font-serif font-bold text-white">{pandit.name}</h3>
+                        <p className="text-saffron-300 text-sm mt-1">{pandit.title}</p>
+                      </div>
+                    </div>
+                    <div className="flex flex-1 flex-col p-5 text-white">
+                      <div className="flex items-center gap-2 text-sm text-white/75 mb-4">
+                        <Star className="w-4 h-4 fill-saffron-400 text-saffron-400" />
+                        <span>{pandit.experience}</span>
+                      </div>
+                      <div className="space-y-3 text-sm">
+                        <div className="flex items-start gap-2.5">
+                          <BookOpen className="w-4 h-4 text-saffron-400 mt-0.5 shrink-0" />
+                          <span className="text-white/80">{pandit.specialty}</span>
+                        </div>
+                        <div className="flex items-start gap-2.5">
+                          <Languages className="w-4 h-4 text-saffron-400 mt-0.5 shrink-0" />
+                          <span className="text-white/80">{pandit.languages}</span>
+                        </div>
+                      </div>
+                      <div className="flex-1" />
+                      <Link to="/explore-poojas" className="mt-5 pt-4 border-t border-white/10 flex items-center justify-between text-sm font-semibold text-saffron-300 hover:text-saffron-200 transition-colors">
+                        Book a pooja <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                      </Link>
+                    </div>
+                  </article>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Devotee Experiences */}
+        {/* <section className="bg-temple-50 py-16 md:py-20 bg-saffron-50">
         <div className="section-container bg-saffron-50 pb-10">
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-8">
             <div className="max-w-2xl">
@@ -459,103 +494,103 @@ export default function Home() {
         </div>
       </section> */}
 
-      {/* Discovery Methods */}
-      <section className="section-container py-16">
-        <div className="text-center mb-12">
-          <h2 className="section-title">Three Ways to Find Your Pooja</h2>
-          <p className="section-subtitle">Choose the path that suits you best</p>
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {/* Explore by Location */}
-          <Link to="/locations" className="card group p-8 text-center hover:border-saffron-200">
-            <div className="w-14 h-14 mx-auto rounded-2xl bg-saffron-50 flex items-center justify-center mb-4 group-hover:bg-saffron-100 transition-colors">
-              <MapPin className="w-7 h-7 text-saffron-600" />
-            </div>
-            <h3 className="text-xl font-serif font-semibold text-temple-900 mb-2">Explore by Location</h3>
-            <p className="text-temple-500 text-sm mb-4">I know where I want my pooja</p>
-            <div className="text-xs text-temple-400 space-y-1">
-              <p>State → Destination → Religious Place → Available Poojas</p>
-            </div>
-            <span className="inline-flex items-center gap-1 text-saffron-600 font-medium text-sm mt-4 group-hover:gap-2 transition-all">
-              Browse Locations <ArrowRight className="w-4 h-4" />
-            </span>
-          </Link>
+        {/* Discovery Methods */}
+        <section className="section-container py-16">
+          <div className="text-center mb-12">
+            <h2 className="section-title">Three Ways to Find Your Pooja</h2>
+            <p className="section-subtitle">Choose the path that suits you best</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* Explore by Location */}
+            <Link to="/locations" className="card group p-8 text-center hover:border-saffron-200">
+              <div className="w-14 h-14 mx-auto rounded-2xl bg-saffron-50 flex items-center justify-center mb-4 group-hover:bg-saffron-100 transition-colors">
+                <MapPin className="w-7 h-7 text-saffron-600" />
+              </div>
+              <h3 className="text-xl font-serif font-semibold text-temple-900 mb-2">Explore by Location</h3>
+              <p className="text-temple-500 text-sm mb-4">I know where I want my pooja</p>
+              <div className="text-xs text-temple-400 space-y-1">
+                <p>State → Destination → Religious Place → Available Poojas</p>
+              </div>
+              <span className="inline-flex items-center gap-1 text-saffron-600 font-medium text-sm mt-4 group-hover:gap-2 transition-all">
+                Browse Locations <ArrowRight className="w-4 h-4" />
+              </span>
+            </Link>
 
-          {/* Explore Poojas */}
-          <Link to="/explore-poojas" className="card group p-8 text-center hover:border-saffron-200">
-            <div className="w-14 h-14 mx-auto rounded-2xl bg-temple-50 flex items-center justify-center mb-4 group-hover:bg-temple-100 transition-colors">
-              <Compass className="w-7 h-7 text-temple-600" />
-            </div>
-            <h3 className="text-xl font-serif font-semibold text-temple-900 mb-2">Explore Poojas</h3>
-            <p className="text-temple-500 text-sm mb-4">I know which pooja I want</p>
-            <div className="text-xs text-temple-400 space-y-1">
-              <p>Rudrabhishek → Available Locations → Location-specific pricing</p>
-            </div>
-            <span className="inline-flex items-center gap-1 text-saffron-600 font-medium text-sm mt-4 group-hover:gap-2 transition-all">
-              Browse Poojas <ArrowRight className="w-4 h-4" />
-            </span>
-          </Link>
+            {/* Explore Poojas */}
+            <Link to="/explore-poojas" className="card group p-8 text-center hover:border-saffron-200">
+              <div className="w-14 h-14 mx-auto rounded-2xl bg-temple-50 flex items-center justify-center mb-4 group-hover:bg-temple-100 transition-colors">
+                <Compass className="w-7 h-7 text-temple-600" />
+              </div>
+              <h3 className="text-xl font-serif font-semibold text-temple-900 mb-2">Explore Poojas</h3>
+              <p className="text-temple-500 text-sm mb-4">I know which pooja I want</p>
+              <div className="text-xs text-temple-400 space-y-1">
+                <p>Rudrabhishek → Available Locations → Location-specific pricing</p>
+              </div>
+              <span className="inline-flex items-center gap-1 text-saffron-600 font-medium text-sm mt-4 group-hover:gap-2 transition-all">
+                Browse Poojas <ArrowRight className="w-4 h-4" />
+              </span>
+            </Link>
 
-          {/* Find a Pooja */}
-          <Link to="/find-a-pooja" className="card group p-8 text-center hover:border-saffron-200">
-            <div className="w-14 h-14 mx-auto rounded-2xl bg-maroon-50 flex items-center justify-center mb-4 group-hover:bg-maroon-100 transition-colors">
-              <Sparkles className="w-7 h-7 text-maroon-600" />
-            </div>
-            <h3 className="text-xl font-serif font-semibold text-temple-900 mb-2">Find a Pooja</h3>
-            <p className="text-temple-500 text-sm mb-4">I'm not sure which pooja I need</p>
-            <div className="text-xs text-temple-400 space-y-1">
-              <p>Select a purpose → Get relevant pooja suggestions</p>
-            </div>
-            <span className="inline-flex items-center gap-1 text-saffron-600 font-medium text-sm mt-4 group-hover:gap-2 transition-all">
-              Get Suggestions <ArrowRight className="w-4 h-4" />
-            </span>
-          </Link>
-        </div>
-      </section>
-
-      {/* Popular States */}
-      <section className="bg-temple-50 py-16">
-        <div className="section-container">
-          <div className="flex items-center justify-between mb-8">
-            <div>
-              <h2 className="section-title">Sacred States</h2>
-              <p className="section-subtitle">Discover poojas across India's holy regions</p>
-            </div>
-            <Link to="/locations" className="hidden sm:flex items-center gap-1 text-saffron-600 font-medium text-sm hover:gap-2 transition-all">
-              View All <ArrowRight className="w-4 h-4" />
+            {/* Find a Pooja */}
+            <Link to="/find-a-pooja" className="card group p-8 text-center hover:border-saffron-200">
+              <div className="w-14 h-14 mx-auto rounded-2xl bg-maroon-50 flex items-center justify-center mb-4 group-hover:bg-maroon-100 transition-colors">
+                <Sparkles className="w-7 h-7 text-maroon-600" />
+              </div>
+              <h3 className="text-xl font-serif font-semibold text-temple-900 mb-2">Find a Pooja</h3>
+              <p className="text-temple-500 text-sm mb-4">I'm not sure which pooja I need</p>
+              <div className="text-xs text-temple-400 space-y-1">
+                <p>Select a purpose → Get relevant pooja suggestions</p>
+              </div>
+              <span className="inline-flex items-center gap-1 text-saffron-600 font-medium text-sm mt-4 group-hover:gap-2 transition-all">
+                Get Suggestions <ArrowRight className="w-4 h-4" />
+              </span>
             </Link>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            {states.map((state) => {
-              const stateLocations = locations.filter((l) => l.state_id === state.id);
-              return (
-                <Link
-                  key={state.id}
-                  to={`/locations/${state.slug}`}
-                  className="card group relative h-56 overflow-hidden"
-                >
-                  {state.image && (
-                    <img
-                      src={state.image}
-                      alt={state.name}
-                      className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      loading="lazy"
-                    />
-                  )}
-                  <div className="absolute inset-0 bg-gradient-to-t from-temple-950/90 via-temple-900/40 to-transparent" />
-                  <div className="absolute bottom-0 left-0 right-0 p-6">
-                    <h3 className="text-2xl font-serif font-bold text-white">{state.name}</h3>
-                    <p className="text-white/70 text-sm mt-1">{stateLocations.length} sacred locations</p>
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+        </section>
 
-      {/* Popular Poojas */}
-      {/* <section className="section-container py-16">
+        {/* Popular States */}
+        <section className="bg-temple-50 py-16">
+          <div className="section-container">
+            <div className="flex items-center justify-between mb-8">
+              <div>
+                <h2 className="section-title">Sacred States</h2>
+                <p className="section-subtitle">Discover poojas across India's holy regions</p>
+              </div>
+              <Link to="/locations" className="hidden sm:flex items-center gap-1 text-saffron-600 font-medium text-sm hover:gap-2 transition-all">
+                View All <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              {states.map((state) => {
+                const stateLocations = locations.filter((l) => l.state_id === state.id);
+                return (
+                  <Link
+                    key={state.id}
+                    to={`/locations/${state.slug}`}
+                    className="card group relative h-56 overflow-hidden"
+                  >
+                    {state.image && (
+                      <img
+                        src={state.image}
+                        alt={state.name}
+                        className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy"
+                      />
+                    )}
+                    <div className="absolute inset-0 bg-gradient-to-t from-temple-950/90 via-temple-900/40 to-transparent" />
+                    <div className="absolute bottom-0 left-0 right-0 p-6">
+                      <h3 className="text-2xl font-serif font-bold text-white">{state.name}</h3>
+                      <p className="text-white/70 text-sm mt-1">{stateLocations.length} sacred locations</p>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* Popular Poojas */}
+        {/* <section className="section-container py-16">
         <div className="flex items-center justify-between mb-8">
           <div>
             <h2 className="section-title">Popular Poojas</h2>
@@ -571,53 +606,116 @@ export default function Home() {
           ))}
         </div>
       </section> */}
-      <PopularPoojasCarousel poojas={poojas} />
 
-      {/* Find by Purpose */}
-      <section className="bg-gradient-to-b from-saffron-50 to-sand-50 py-16">
-        <div className="section-container">
-          <div className="text-center mb-10">
-            <h2 className="section-title">What Would You Like Help With?</h2>
-            <p className="section-subtitle">Select your purpose and we'll suggest the right pooja</p>
-          </div>
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-            {purposes.map((purpose) => (
-              <Link
-                key={purpose.id}
-                to={`/find-a-pooja?purpose=${purpose.slug}`}
-                className="card group p-6 text-center hover:border-saffron-200 hover:shadow-md"
-              >
-                <div className="w-12 h-12 mx-auto rounded-xl bg-white shadow-sm flex items-center justify-center mb-3 group-hover:bg-saffron-50 transition-colors">
-                  <Star className="w-6 h-6 text-saffron-500" />
-                </div>
-                <h3 className="text-sm font-medium text-temple-800 group-hover:text-saffron-700 transition-colors">
-                  {purpose.name}
-                </h3>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="section-container py-16">
-        <div className="relative rounded-2xl overflow-hidden bg-gradient-to-br from-temple-800 to-temple-950 p-12 text-center">
-          <div className="absolute inset-0 opacity-10">
-            <div className="absolute top-0 left-0 w-40 h-40 border-2 border-saffron-400 rounded-full -translate-x-20 -translate-y-20" />
-            <div className="absolute bottom-0 right-0 w-60 h-60 border-2 border-saffron-400 rounded-full translate-x-30 translate-y-30" />
-          </div>
-          <div className="relative">
-            <Calendar className="w-12 h-12 text-saffron-400 mx-auto mb-4" />
-            <h2 className="text-3xl font-serif font-bold text-white mb-4">Ready to Book Your Pooja?</h2>
-            <p className="text-white/70 max-w-xl mx-auto mb-8">
-              Browse our catalogue of authentic Vedic rituals and book at your preferred sacred destination.
+        {/* Popular Pooja Destinations */}
+        <section className="section-container py-16">
+          <div className="mb-8">
+            <h2 className="section-title">
+              Popular Pooja Destinations in Uttarakhand
+            </h2>
+            <p className="section-subtitle">
+              Book authentic Vedic Poojas in Haridwar and Rishikesh with experienced Pandits.
             </p>
-            <Link to="/explore-poojas" className="btn-primary text-base px-8 py-3.5">
-              Book a Pooja <ArrowRight className="w-5 h-5" />
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <Link
+              to="/locations/uttarakhand/haridwar"
+              className="card group p-6 hover:border-saffron-300 hover:shadow-lg transition-all"
+            >
+              <div className="flex items-center gap-2 text-saffron-600 mb-3">
+                <MapPin className="w-5 h-5" />
+                <span className="text-sm font-medium">Uttarakhand</span>
+              </div>
+
+              <h3 className="text-2xl font-serif font-bold text-temple-900 mb-2">
+                Pooja Booking in Haridwar
+              </h3>
+
+              <p className="text-temple-500 mb-4">
+                Explore sacred rituals and book experienced Pandits for Poojas in Haridwar.
+              </p>
+
+              <span className="inline-flex items-center gap-2 text-saffron-600 font-semibold">
+                Explore Haridwar Poojas
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </span>
+            </Link>
+
+            <Link
+              to="/locations/uttarakhand/rishikesh"
+              className="card group p-6 hover:border-saffron-300 hover:shadow-lg transition-all"
+            >
+              <div className="flex items-center gap-2 text-saffron-600 mb-3">
+                <MapPin className="w-5 h-5" />
+                <span className="text-sm font-medium">Uttarakhand</span>
+              </div>
+
+              <h3 className="text-2xl font-serif font-bold text-temple-900 mb-2">
+                Pooja Booking in Rishikesh
+              </h3>
+
+              <p className="text-temple-500 mb-4">
+                Discover sacred Poojas and arrange Vedic rituals in Rishikesh.
+              </p>
+
+              <span className="inline-flex items-center gap-2 text-saffron-600 font-semibold">
+                Explore Rishikesh Poojas
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </span>
             </Link>
           </div>
-        </div>
-      </section>
-    </div>
+        </section>
+
+        <PopularPoojasCarousel poojas={poojas} />
+
+        {/* Find by Purpose */}
+        <section className="bg-gradient-to-b from-saffron-50 to-sand-50 py-16">
+          <div className="section-container">
+            <div className="text-center mb-10">
+              <h2 className="section-title">What Would You Like Help With?</h2>
+              <p className="section-subtitle">Select your purpose and we'll suggest the right pooja</p>
+            </div>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+              {purposes.map((purpose) => (
+                <Link
+                  key={purpose.id}
+                  to={`/find-a-pooja?purpose=${purpose.slug}`}
+                  className="card group p-6 text-center hover:border-saffron-200 hover:shadow-md"
+                >
+                  <div className="w-12 h-12 mx-auto rounded-xl bg-white shadow-sm flex items-center justify-center mb-3 group-hover:bg-saffron-50 transition-colors">
+                    <Star className="w-6 h-6 text-saffron-500" />
+                  </div>
+                  <h3 className="text-sm font-medium text-temple-800 group-hover:text-saffron-700 transition-colors">
+                    {purpose.name}
+                  </h3>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* CTA Section */}
+        <section className="section-container py-16">
+          <div className="relative rounded-2xl overflow-hidden bg-gradient-to-br from-temple-800 to-temple-950 p-12 text-center">
+            <div className="absolute inset-0 opacity-10">
+              <div className="absolute top-0 left-0 w-40 h-40 border-2 border-saffron-400 rounded-full -translate-x-20 -translate-y-20" />
+              <div className="absolute bottom-0 right-0 w-60 h-60 border-2 border-saffron-400 rounded-full translate-x-30 translate-y-30" />
+            </div>
+            <div className="relative">
+              <Calendar className="w-12 h-12 text-saffron-400 mx-auto mb-4" />
+              <h2 className="text-3xl font-serif font-bold text-white mb-4">Ready to Book Your Pooja?</h2>
+              <p className="text-white/70 max-w-xl mx-auto mb-8">
+                Browse our catalogue of authentic Vedic rituals and book at your preferred sacred destination.
+              </p>
+              <Link to="/explore-poojas" className="btn-primary text-base px-8 py-3.5">
+                Book a Pooja <ArrowRight className="w-5 h-5" />
+              </Link>
+            </div>
+          </div>
+        </section>
+      </div>
+    </>
+
   );
 }

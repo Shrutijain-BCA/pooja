@@ -7,6 +7,7 @@ import { formatPrice } from '../lib/helpers';
 import { LoadingSpinner } from '../components/Loading';
 import ErrorState from '../components/ErrorState';
 import EmptyState from '../components/EmptyState';
+import { Helmet } from 'react-helmet-async';
 
 export default function LocationDetail() {
   const { stateSlug, locationSlug } = useParams<{ stateSlug: string; locationSlug: string }>();
@@ -52,6 +53,31 @@ export default function LocationDetail() {
 
   return (
     <div>
+      <Helmet>
+      <title>
+        {`Pooja Booking in ${location.name} | Pandit Pooja Seva`}
+      </title>
+
+      <meta
+        name="description"
+        content={`Explore Pooja services in ${location.name}, ${location.state?.name ?? ''}. View available rituals and book Poojas online with Pandit Pooja Seva.`}
+      />
+
+      <link
+        rel="canonical"
+        href={`https://panditpoojaseva.com/locations/${stateSlug}/${locationSlug}`}
+      />
+
+      <meta
+        property="og:title"
+        content={`Pooja Booking in ${location.name} | Pandit Pooja Seva`}
+      />
+
+      <meta
+        property="og:description"
+        content={`Explore available Poojas and book online in ${location.name}.`}
+      />
+    </Helmet>
       {/* Hero */}
       <div className="relative h-72 md:h-96 overflow-hidden">
         {location.image ? (
@@ -74,8 +100,10 @@ export default function LocationDetail() {
             <MapPin className="w-4 h-4" />
             <span className="capitalize">{location.type}</span>
           </div>
-          <h1 className="text-3xl md:text-4xl font-serif font-bold text-white">{location.name}</h1>
-        </div>
+            <h1 className="text-3xl md:text-4xl font-serif font-bold text-white">
+  Pooja Booking in {location.name}
+</h1>
+          </div>
       </div>
 
       <div className="section-container py-8">
