@@ -53,31 +53,53 @@ export default function LocationDetail() {
 
   return (
     <div>
+      
       <Helmet>
-      <title>
-        {`Pooja Booking in ${location.name} | Pandit Pooja Seva`}
-      </title>
+        {(() => {
+          const locationName = location.name;
+          const stateName = location.state?.name ?? '';
 
-      <meta
-        name="description"
-        content={`Explore Pooja services in ${location.name}, ${location.state?.name ?? ''}. View available rituals and book Poojas online with Pandit Pooja Seva.`}
-      />
+          const pageTitle = `Book Pooja in ${locationName}, ${stateName} | Pandit Pooja Seva`;
 
-      <link
-        rel="canonical"
-        href={`https://panditpoojaseva.com/locations/${stateSlug}/${locationSlug}`}
-      />
+          const descriptionParts = [
+            `Book authentic Poojas in ${locationName}, ${stateName}.`,
+            location.description,
+            location.significance,
+          ].filter(Boolean);
 
-      <meta
-        property="og:title"
-        content={`Pooja Booking in ${location.name} | Pandit Pooja Seva`}
-      />
+          const pageDescription = descriptionParts
+            .join(' ')
+            .replace(/\s+/g, ' ')
+            .slice(0, 157)
+            .trim() + '...';
 
-      <meta
-        property="og:description"
-        content={`Explore available Poojas and book online in ${location.name}.`}
-      />
-    </Helmet>
+          const canonicalUrl =
+            `https://panditpoojaseva.com/locations/${stateSlug}/${locationSlug}`;
+
+          return (
+            <>
+              <title>{pageTitle}</title>
+
+              <meta
+                name="description"
+                content={pageDescription}
+              />
+
+              <link rel="canonical" href={canonicalUrl} />
+
+              <meta property="og:title" content={pageTitle} />
+              <meta property="og:description" content={pageDescription} />
+              <meta property="og:url" content={canonicalUrl} />
+              <meta property="og:type" content="website" />
+
+              <meta name="twitter:card" content="summary_large_image" />
+              <meta name="twitter:title" content={pageTitle} />
+              <meta name="twitter:description" content={pageDescription} />
+            </>
+          );
+        })()}
+      </Helmet>
+
       {/* Hero */}
       <div className="relative h-72 md:h-96 overflow-hidden">
         {location.image ? (
@@ -100,10 +122,10 @@ export default function LocationDetail() {
             <MapPin className="w-4 h-4" />
             <span className="capitalize">{location.type}</span>
           </div>
-            <h1 className="text-3xl md:text-4xl font-serif font-bold text-white">
-  Pooja Booking in {location.name}
-</h1>
-          </div>
+          <h1 className="text-3xl md:text-4xl font-serif font-bold text-white">
+            Book Pooja in {location.name}, {location.state?.name}
+          </h1>
+        </div>
       </div>
 
       <div className="section-container py-8">
