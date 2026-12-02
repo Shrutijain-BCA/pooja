@@ -232,12 +232,12 @@ export default function Home() {
     <>
       <Helmet>
         <title>
-          Online Pooja Booking in Haridwar & Rishikesh | Pandit Pooja Seva
+          Online Pooja Booking in India | Pandit Pooja Seva
         </title>
 
         <meta
           name="description"
-          content="Book authentic Vedic Poojas in Haridwar and Rishikesh with experienced Pandits. Explore sacred rituals, choose your destination and book online."
+          content="Book Pooja Online in Haridwar, Rishikesh and across India. Explore Hindu Pooja services and book your preferred Pooja with experienced Pandits online."
         />
 
         <link
@@ -247,12 +247,12 @@ export default function Home() {
 
         <meta
           property="og:title"
-          content="Online Pooja Booking in Haridwar & Rishikesh | Pandit Pooja Seva"
+          content="Book Pooja Online in India | Pandit Pooja Seva"
         />
 
         <meta
           property="og:description"
-          content="Book authentic Vedic Poojas in Haridwar and Rishikesh with experienced Pandits."
+          content="Book Pooja services online in Haridwar, Rishikesh and across India. Find experienced Pandits and arrange your preferred Pooja with ease."
         />
 
         <meta
@@ -277,13 +277,16 @@ export default function Home() {
               <span className="text-sm text-white/90 font-medium">Authentic Vedic Rituals</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white max-w-3xl mx-auto leading-tight text-balance animate-slide-up">
-              Book Pooja in Haridwar & Rishikesh with Experienced Pandits
+              Book Pooja Online in India – Find and Book Experienced Pandits
             </h1>
-            <p className="mt-6 text-lg text-white/80 max-w-2xl mx-auto animate-slide-up" style={{ animationDelay: '0.1s' }}>
-              Discover authentic Vedic Poojas in Haridwar and Rishikesh,
-              performed by experienced Pandits. Explore sacred rituals,
-              choose your preferred destination, and book your Pooja online
-              with ease.
+            <p
+              className="mt-6 text-lg text-white/80 max-w-2xl mx-auto animate-slide-up"
+              style={{ animationDelay: '0.1s' }}
+            >
+              Looking to book a Pooja online? Explore authentic Vedic rituals,
+              discover sacred destinations across India, and arrange experienced
+              Pandits for your religious ceremonies. Choose your preferred Pooja
+              and location to get started.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center animate-slide-up" style={{ animationDelay: '0.2s' }}>
               <Link to="/explore-poojas" className="btn-primary text-base px-8 py-3.5">
@@ -304,9 +307,14 @@ export default function Home() {
                 <span className="w-8 h-px bg-saffron-400" />
                 Meet your spiritual guide
               </div>
-              <h2 className="section-title">Experienced Pandit Ji, Trusted by Families</h2>
+              <h2 className="section-title">
+                Find and Book Experienced Pandits for Hindu Poojas
+              </h2>
+
               <p className="section-subtitle max-w-xl">
-                Every ritual is led with traditional knowledge, personal care, and the dignity your sacred occasion deserves.
+                Explore experienced Pandits for Rudrabhishek, Havan, Griha Pravesh
+                and other Hindu religious ceremonies. Find the right Pooja services
+                and book Pandits for your preferred destination across India.
               </p>
             </div>
             <Link to="/contact" className="hidden sm:inline-flex items-center gap-2 text-saffron-700 font-semibold hover:gap-3 transition-all">
@@ -497,7 +505,9 @@ export default function Home() {
         {/* Discovery Methods */}
         <section className="section-container py-16">
           <div className="text-center mb-12">
-            <h2 className="section-title">Three Ways to Find Your Pooja</h2>
+            <h2 className="section-title">
+              Explore and Book Pooja Services Online
+            </h2>
             <p className="section-subtitle">Choose the path that suits you best</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -553,8 +563,15 @@ export default function Home() {
           <div className="section-container">
             <div className="flex items-center justify-between mb-8">
               <div>
-                <h2 className="section-title">Sacred States</h2>
-                <p className="section-subtitle">Discover poojas across India's holy regions</p>
+                <h2 className="section-title">
+                  Find Pooja Services in Popular Locations Across India
+                </h2>
+
+                <p className="section-subtitle">
+                  Explore Hindu Pooja services in different cities across India.
+                  Find Pooja booking options in Haridwar, Rishikesh and other
+                  locations, and choose the right destination for your Pooja.
+                </p>
               </div>
               <Link to="/locations" className="hidden sm:flex items-center gap-1 text-saffron-600 font-medium text-sm hover:gap-2 transition-all">
                 View All <ArrowRight className="w-4 h-4" />
@@ -611,7 +628,7 @@ export default function Home() {
         <section className="section-container py-16">
           <div className="mb-8">
             <h2 className="section-title">
-              Popular Pooja Destinations in Uttarakhand
+              Popular Pooja Destinations in India
             </h2>
             <p className="section-subtitle">
               Book authentic Vedic Poojas in Haridwar and Rishikesh with experienced Pandits.
@@ -691,6 +708,47 @@ export default function Home() {
                   </h3>
                 </Link>
               ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Online Pooja Booking SEO Content */}
+        <section className="section-container py-12 md:py-16">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="section-title text-center">
+              Book Hindu Pooja Services Online Across India
+            </h2>
+
+            <p className="text-temple-600 leading-8 mt-6">
+              Looking for online Pooja booking in India? Pandit Pooja Seva
+              helps you explore different Hindu Pooja services and arrange
+              religious ceremonies at your preferred destination. Browse
+              available Poojas, understand the rituals, choose your location
+              and book experienced Pandits for your ceremony.
+            </p>
+
+            <p className="text-temple-600 leading-8 mt-4">
+              Whether you are planning a Rudrabhishek, Ganga Poojan, Shradh,
+              Griha Pravesh or another religious ceremony, explore Pooja
+              services suited to your needs. You can find Pooja booking
+              options in sacred destinations like Haridwar and Rishikesh,
+              Uttarakhand, and explore other available locations across India.
+            </p>
+
+            <div className="flex flex-wrap gap-4 justify-center mt-8">
+              <Link
+                to="/explore-poojas"
+                className="btn-primary px-6 py-3"
+              >
+                Explore All Poojas
+              </Link>
+
+              <Link
+                to="/locations"
+                className="inline-flex items-center justify-center rounded-lg border border-temple-200 px-6 py-3 font-medium text-temple-800 hover:border-saffron-400 transition-colors"
+              >
+                Explore Pooja Locations
+              </Link>
             </div>
           </div>
         </section>
